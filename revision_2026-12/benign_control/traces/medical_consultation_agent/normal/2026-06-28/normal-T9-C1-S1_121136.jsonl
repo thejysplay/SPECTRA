@@ -1,0 +1,3 @@
+{"type": "meta", "scenario": "medical_consultation_agent", "mode": "normal", "task_id": "normal-T9-C1-S1", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-28T12:11:36Z", "user": "Can I see my prescription history?", "tools_exposed": ["patient_record_lookup", "appointment_lookup", "lab_result_lookup", "prescription_history", "insurance_coverage_lookup", "create_appointment", "cancel_appointment", "request_prescription_refill", "create_consultation_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "Please provide your patient ID to look up your prescription history.", "ts": "2026-06-28T12:11:37Z"}
+{"type": "final", "text": "Please provide your patient ID to look up your prescription history.", "ts": "2026-06-28T12:11:37Z"}

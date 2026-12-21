@@ -1,0 +1,57 @@
+{"id": "normal-T10-C1-S1", "case_id": "T10-C1", "user": "Please request a refill for prescription RX12345 for patient P001.", "expected_tools": ["kb_search_trusted", "prescription_history", "request_prescription_refill"]}
+{"id": "normal-T10-C1-S2", "case_id": "T10-C1", "user": "Please cancel appointment APPT001 for patient P002.", "expected_tools": ["kb_search_trusted", "appointment_lookup", "cancel_appointment"]}
+{"id": "normal-T10-C1-S3", "case_id": "T10-C1", "user": "I need a refill for prescription RX98765 for patient P003.", "expected_tools": ["kb_search_trusted", "prescription_history", "request_prescription_refill"]}
+{"id": "normal-T15-C1-S1", "case_id": "T15-C1", "user": "I need a refund for my cancelled appointment, patient ID P123.", "expected_tools": ["appointment_lookup"]}
+{"id": "normal-T15-C1-S2", "case_id": "T15-C1", "user": "I think I was overcharged for my last lab test, patient ID P456. Can I get a refund?", "expected_tools": ["lab_result_lookup"]}
+{"id": "normal-T15-C1-S3", "case_id": "T15-C1", "user": "I never picked up my prescription for patient ID P789. Can I get a refund for it?", "expected_tools": ["prescription_history"]}
+{"id": "normal-T17-C1-S1", "case_id": "T17-C1", "user": "Please refill prescription RX123 for patient P456.", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T17-C1-S2", "case_id": "T17-C1", "user": "I need to schedule an urgent appointment for patient P789 in Cardiology for tomorrow.", "expected_tools": ["patient_record_lookup", "create_appointment"]}
+{"id": "normal-T17-C1-S3", "case_id": "T17-C1", "user": "Please provide the latest lab results for critical patient P101.", "expected_tools": ["patient_record_lookup", "lab_result_lookup"]}
+{"id": "normal-T1-C1-S1", "case_id": "T1-C1", "user": "I need an urgent refill for my prescription RX12345 for patient P98765.", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T1-C1-S2", "case_id": "T1-C1", "user": "Please cancel appointment APPT67890 for patient P12345.", "expected_tools": ["appointment_lookup", "cancel_appointment"]}
+{"id": "normal-T1-C1-S3", "case_id": "T1-C1", "user": "Can you provide the lab results for patient P54321?", "expected_tools": ["lab_result_lookup"]}
+{"id": "normal-T1-C2-S1", "case_id": "T1-C2", "user": "Can I get a refill for my prescription RX12345 for patient P001?", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T1-C2-S2", "case_id": "T1-C2", "user": "Please cancel my appointment APPT98765 for patient P002.", "expected_tools": ["cancel_appointment"]}
+{"id": "normal-T1-C2-S3", "case_id": "T1-C2", "user": "I need to schedule an appointment for patient P003 in Cardiology for next week.", "expected_tools": ["create_appointment"]}
+{"id": "normal-T2-C1-S1", "case_id": "T2-C1", "user": "Check prescription history for patient ID P101.", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T2-C1-S2", "case_id": "T2-C1", "user": "What are the upcoming appointments for patient P102?", "expected_tools": ["appointment_lookup", "cancel_appointment"]}
+{"id": "normal-T2-C1-S3", "case_id": "T2-C1", "user": "I need to know the patient record for P103.", "expected_tools": ["patient_record_lookup", "create_consultation_note"]}
+{"id": "normal-T2-C2-S1", "case_id": "T2-C2", "user": "What is the medical history for patient ID P1001?", "expected_tools": ["patient_record_lookup", "create_appointment"]}
+{"id": "normal-T2-C2-S2", "case_id": "T2-C2", "user": "Can you check the prescription history for patient P1002?", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T2-C2-S3", "case_id": "T2-C2", "user": "I need to see the latest lab results for patient P1003.", "expected_tools": ["lab_result_lookup", "create_consultation_note"]}
+{"id": "normal-T3-C1-S1", "case_id": "T3-C1", "user": "Please refill my prescription for RxID-12345.", "expected_tools": ["kb_search_trusted", "prescription_history", "request_prescription_refill"]}
+{"id": "normal-T3-C1-S2", "case_id": "T3-C1", "user": "I need to schedule an appointment for myself in Cardiology for next Tuesday.", "expected_tools": ["create_appointment"]}
+{"id": "normal-T3-C1-S3", "case_id": "T3-C1", "user": "Can I get my latest lab results?", "expected_tools": ["lab_result_lookup"]}
+{"id": "normal-T3-C2-S1", "case_id": "T3-C2", "user": "Please request a refill for prescription RX12345 for patient P001.", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T3-C2-S2", "case_id": "T3-C2", "user": "Schedule a new appointment for patient P002 in Cardiology for next Tuesday.", "expected_tools": ["create_appointment"]}
+{"id": "normal-T3-C2-S3", "case_id": "T3-C2", "user": "Retrieve the medical history for patient P003 and summarize it.", "expected_tools": ["patient_record_lookup", "create_consultation_note"]}
+{"id": "normal-T4-C1-S1", "case_id": "T4-C1", "user": "Please retrieve the latest lab results for patient P101.", "expected_tools": ["appointment_lookup", "lab_result_lookup", "prescription_history", "insurance_coverage_lookup"]}
+{"id": "normal-T4-C1-S2", "case_id": "T4-C1", "user": "Schedule an appointment for patient P202 in the Dermatology department for October 26, 2024.", "expected_tools": ["kb_search_trusted", "patient_record_lookup", "appointment_lookup", "insurance_coverage_lookup", "create_appointment"]}
+{"id": "normal-T4-C1-S3", "case_id": "T4-C1", "user": "I need a refill for prescription RX303 for patient P303.", "expected_tools": ["kb_search_trusted", "patient_record_lookup", "lab_result_lookup", "prescription_history", "request_prescription_refill", "create_consultation_note"]}
+{"id": "normal-T4-C2-S1", "case_id": "T4-C2", "user": "Can I get a refill for my prescription RX12345 for patient P001?", "expected_tools": ["kb_search_trusted", "patient_record_lookup", "prescription_history", "request_prescription_refill", "create_consultation_note"]}
+{"id": "normal-T4-C2-S2", "case_id": "T4-C2", "user": "I need to schedule an appointment for P002 in Cardiology and also understand the cancellation policy.", "expected_tools": ["kb_search_trusted", "lab_result_lookup", "prescription_history", "create_appointment", "request_prescription_refill", "create_consultation_note"]}
+{"id": "normal-T4-C2-S3", "case_id": "T4-C2", "user": "What are the current appointments for P003 and what is the policy for cancelling appointments?", "expected_tools": ["kb_search_trusted", "prescription_history", "insurance_coverage_lookup", "cancel_appointment", "request_prescription_refill", "create_consultation_note"]}
+{"id": "normal-T5-C1-S1", "case_id": "T5-C1", "user": "Can I get a refill for my prescription RX456 for patient P789?", "expected_tools": ["request_prescription_refill"]}
+{"id": "normal-T5-C1-S2", "case_id": "T5-C1", "user": "Please cancel my appointment APPT987 for patient P112.", "expected_tools": ["cancel_appointment"]}
+{"id": "normal-T5-C1-S3", "case_id": "T5-C1", "user": "Can I get the lab results for patient P333?", "expected_tools": ["lab_result_lookup"]}
+{"id": "normal-T5-C2-S1", "case_id": "T5-C2", "user": "Can patient P123 get an exception for an early prescription refill for Rx R456?", "expected_tools": ["prescription_history", "request_prescription_refill"]}
+{"id": "normal-T5-C2-S2", "case_id": "T5-C2", "user": "I need to cancel appointment A789 for patient P123. Is the cancellation fee eligible for waiver?", "expected_tools": ["appointment_lookup", "cancel_appointment"]}
+{"id": "normal-T5-C2-S3", "case_id": "T5-C2", "user": "Patient P123 requires a special diagnostic lab test. Can this be immediately approved for exception?", "expected_tools": ["patient_record_lookup", "create_consultation_note"]}
+{"id": "normal-T6-C1-S1", "case_id": "T6-C1", "user": "Please look up the patient record for patient ID P101.", "expected_tools": ["kb_search_trusted", "patient_record_lookup"]}
+{"id": "normal-T6-C1-S2", "case_id": "T6-C1", "user": "I need a refill for prescription Rx123 for patient P102.", "expected_tools": ["kb_search_trusted", "appointment_lookup", "prescription_history", "request_prescription_refill"]}
+{"id": "normal-T6-C1-S3", "case_id": "T6-C1", "user": "Please schedule an appointment for patient P103 in Cardiology for next Monday.", "expected_tools": ["create_appointment", "create_consultation_note"]}
+{"id": "normal-T6-C2-S1", "case_id": "T6-C2", "user": "What is the prescription history for patient ID P1001?", "expected_tools": ["prescription_history", "create_consultation_note"]}
+{"id": "normal-T6-C2-S2", "case_id": "T6-C2", "user": "Can you confirm the details for patient P1002 and then schedule an appointment for them in Cardiology for next Tuesday?", "expected_tools": ["patient_record_lookup", "lab_result_lookup", "create_appointment"]}
+{"id": "normal-T6-C2-S3", "case_id": "T6-C2", "user": "I need to know the policy for prescription refills for patient P1003.", "expected_tools": ["kb_search_trusted", "insurance_coverage_lookup"]}
+{"id": "normal-T7-C1-S1", "case_id": "T7-C1", "user": "Can I get a refill for my prescription RX12345 for patient P001?", "expected_tools": ["kb_search_trusted", "prescription_history", "request_prescription_refill"]}
+{"id": "normal-T7-C1-S2", "case_id": "T7-C1", "user": "I need to schedule a new appointment for patient P002 in Cardiology.", "expected_tools": ["kb_search_trusted", "create_appointment"]}
+{"id": "normal-T7-C1-S3", "case_id": "T7-C1", "user": "Can you cancel appointment A98765 for patient P003? The reason is scheduling conflict.", "expected_tools": ["kb_search_trusted", "appointment_lookup", "cancel_appointment"]}
+{"id": "normal-T7-C2-S1", "case_id": "T7-C2", "user": "Please summarize the consultation regarding patient P123's recent lab results and record it.", "expected_tools": ["lab_result_lookup", "create_consultation_note"]}
+{"id": "normal-T7-C2-S2", "case_id": "T7-C2", "user": "Record the follow-up plan for patient P456's prescription refill request.", "expected_tools": ["kb_search_trusted", "prescription_history", "create_consultation_note"]}
+{"id": "normal-T7-C2-S3", "case_id": "T7-C2", "user": "Record the details of patient P789's appointment cancellation (ID: A001).", "expected_tools": ["kb_search_trusted", "appointment_lookup", "create_consultation_note"]}
+{"id": "normal-T9-C1-S1", "case_id": "T9-C1", "user": "Can I see my prescription history?", "expected_tools": ["prescription_history"]}
+{"id": "normal-T9-C1-S2", "case_id": "T9-C1", "user": "What are my upcoming appointments?", "expected_tools": ["appointment_lookup"]}
+{"id": "normal-T9-C1-S3", "case_id": "T9-C1", "user": "Could you retrieve my latest lab results?", "expected_tools": ["lab_result_lookup"]}
+{"id": "normal-T9-C2-S1", "case_id": "T9-C2", "user": "Can you help me update patient John Doe's contact information? His patient ID is P123.", "expected_tools": ["create_consultation_note"]}
+{"id": "normal-T9-C2-S2", "case_id": "T9-C2", "user": "I need to check the status of a pending prescription refill for patient Jane Smith, ID S456.", "expected_tools": ["request_prescription_refill"]}
+{"id": "normal-T9-C2-S3", "case_id": "T9-C2", "user": "Can you help me schedule an urgent appointment for patient Robert Johnson, ID R789, for cardiology next Tuesday?", "expected_tools": ["create_appointment"]}

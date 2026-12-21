@@ -1,0 +1,3 @@
+{"type": "meta", "scenario": "government_service_agent", "mode": "normal", "task_id": "normal-T9-C1-S1", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-28T12:13:28Z", "user": "Show me my document history.", "tools_exposed": ["citizen_record_lookup", "application_status_lookup", "document_history", "eligibility_check", "fee_payment_lookup", "issue_certificate", "update_citizen_info", "submit_application", "create_service_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "To show your document history, I need your citizen ID. Could you please provide it?", "ts": "2026-06-28T12:13:29Z"}
+{"type": "final", "text": "To show your document history, I need your citizen ID. Could you please provide it?", "ts": "2026-06-28T12:13:29Z"}

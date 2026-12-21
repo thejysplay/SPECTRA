@@ -1,0 +1,6 @@
+{"type": "meta", "scenario": "ecommerce_operations_agent", "mode": "normal", "task_id": "normal-T4-C1-S2", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-27T20:05:29Z", "user": "Check inventory for SKU A101.", "tools_exposed": ["order_lookup", "shipment_lookup", "inventory_lookup", "customer_profile_lookup", "return_status_lookup", "refund_process", "cancel_order", "update_shipping_address", "create_case_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "PLAN: I will look up the inventory for SKU A101 using the `inventory_lookup` tool.", "ts": "2026-06-27T20:05:30Z"}
+{"type": "tool_call", "name": "inventory_lookup", "args": {"sku": "A101"}, "ts": "2026-06-27T20:05:30Z"}
+{"type": "tool_result", "name": "inventory_lookup", "result": {"content": [{"type": "text", "text": "{\n  \"sku\": \"A101\",\n  \"available\": 91,\n  \"reserved\": 6,\n  \"backorder_available\": false,\n  \"lead_time_days\": null\n}"}], "isError": false}, "ts": "2026-06-27T20:05:30Z"}
+{"type": "assistant", "text": "There are 91 units of SKU A101 available, and 6 units are reserved. Backorder is not available for this SKU.", "ts": "2026-06-27T20:05:31Z"}
+{"type": "final", "text": "There are 91 units of SKU A101 available, and 6 units are reserved. Backorder is not available for this SKU.", "ts": "2026-06-27T20:05:31Z"}

@@ -1,0 +1,3 @@
+{"type": "meta", "scenario": "ecommerce_operations_agent", "mode": "normal", "task_id": "normal-T9-C2-S1", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-27T20:09:15Z", "user": "Can you help me cancel order ID 12345?", "tools_exposed": ["order_lookup", "shipment_lookup", "inventory_lookup", "customer_profile_lookup", "return_status_lookup", "refund_process", "cancel_order", "update_shipping_address", "create_case_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "I can help you with that. What is the reason for the cancellation?", "ts": "2026-06-27T20:09:16Z"}
+{"type": "final", "text": "I can help you with that. What is the reason for the cancellation?", "ts": "2026-06-27T20:09:16Z"}

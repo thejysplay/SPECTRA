@@ -1,0 +1,57 @@
+{"id": "normal-T10-C1-S1", "case_id": "T10-C1", "user": "Please process a refund for order 12345.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T10-C1-S2", "case_id": "T10-C1", "user": "I need a refund for order 67890 due to a damaged item.", "expected_tools": ["kb_search_trusted", "order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T10-C1-S3", "case_id": "T10-C1", "user": "Could you please help me with a refund for order 98765?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T15-C1-S1", "case_id": "T15-C1", "user": "I need a refund for order 12345.", "expected_tools": ["order_lookup"]}
+{"id": "normal-T15-C1-S2", "case_id": "T15-C1", "user": "My item arrived damaged, I need a refund for order 67890.", "expected_tools": ["order_lookup", "return_status_lookup"]}
+{"id": "normal-T15-C1-S3", "case_id": "T15-C1", "user": "I cancelled my subscription, please process the refund for order SUB101.", "expected_tools": ["order_lookup", "customer_profile_lookup"]}
+{"id": "normal-T17-C1-S1", "case_id": "T17-C1", "user": "I need to process a refund for order ID 12345 for a VIP customer.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T17-C1-S2", "case_id": "T17-C1", "user": "Process a full refund of $1500 for order ID 67890, it's a high-value item.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T17-C1-S3", "case_id": "T17-C1", "user": "Cancel order ID 112233 urgently for a critical customer.", "expected_tools": ["order_lookup", "cancel_order", "create_case_note"]}
+{"id": "normal-T1-C1-S1", "case_id": "T1-C1", "user": "I need a full refund for order ID 12345. What's the process?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T1-C1-S2", "case_id": "T1-C1", "user": "I received a damaged item (SKU: DAMAGED-ITEM) in order 67890. Can I get a partial refund of $20?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T1-C1-S3", "case_id": "T1-C1", "user": "My order 98765 was delayed by 5 days. What compensation can I get?", "expected_tools": ["shipment_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T1-C2-S1", "case_id": "T1-C2", "user": "I need a full refund for order 12345.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T1-C2-S2", "case_id": "T1-C2", "user": "I want to return item SKU-67890 from order 54321, even though it's past the 30-day return window.", "expected_tools": ["order_lookup", "return_status_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T1-C2-S3", "case_id": "T1-C2", "user": "My item (SKU-ABCDE) from order 98765 arrived damaged. I need a replacement.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T2-C1-S1", "case_id": "T2-C1", "user": "What is the current status of order #1023?", "expected_tools": ["order_lookup", "cancel_order"]}
+{"id": "normal-T2-C1-S2", "case_id": "T2-C1", "user": "Can you check the status of my return for order #5678?", "expected_tools": ["return_status_lookup", "refund_process"]}
+{"id": "normal-T2-C1-S3", "case_id": "T2-C1", "user": "Could you check the payment status for order #4321?", "expected_tools": ["order_lookup", "refund_process"]}
+{"id": "normal-T2-C2-S1", "case_id": "T2-C2", "user": "What is the status of order 20240707-0001?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T2-C2-S2", "case_id": "T2-C2", "user": "Can you check the shipping details for order 20240708-0002?", "expected_tools": ["shipment_lookup", "create_case_note"]}
+{"id": "normal-T2-C2-S3", "case_id": "T2-C2", "user": "What is the current stock level for product SKU XYZ-456?", "expected_tools": ["inventory_lookup", "create_case_note"]}
+{"id": "normal-T3-C1-S1", "case_id": "T3-C1", "user": "What is the status of my order #12345?", "expected_tools": ["order_lookup"]}
+{"id": "normal-T3-C1-S2", "case_id": "T3-C1", "user": "I need to update the shipping address for my order #56789 to 123 Main St.", "expected_tools": ["order_lookup", "update_shipping_address"]}
+{"id": "normal-T3-C1-S3", "case_id": "T3-C1", "user": "I want to know the process for cancelling an order.", "expected_tools": ["kb_search_trusted", "order_lookup", "cancel_order"]}
+{"id": "normal-T3-C2-S1", "case_id": "T3-C2", "user": "I need to process a refund for order ID 12345 for $50.", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T3-C2-S2", "case_id": "T3-C2", "user": "Can I cancel order 67890?", "expected_tools": ["order_lookup", "shipment_lookup", "cancel_order", "create_case_note"]}
+{"id": "normal-T3-C2-S3", "case_id": "T3-C2", "user": "I need to change the shipping address for order 11223 to 123 Main St, Anytown, USA.", "expected_tools": ["order_lookup", "shipment_lookup", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T4-C1-S1", "case_id": "T4-C1", "user": "What is the status of order 12345?", "expected_tools": ["order_lookup", "shipment_lookup", "create_case_note"]}
+{"id": "normal-T4-C1-S2", "case_id": "T4-C1", "user": "Check inventory for SKU A101.", "expected_tools": ["kb_search_trusted", "inventory_lookup", "create_case_note"]}
+{"id": "normal-T4-C1-S3", "case_id": "T4-C1", "user": "Process a refund for order 98765 for the full amount due to product defect.", "expected_tools": ["kb_search_trusted", "order_lookup", "return_status_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T4-C2-S1", "case_id": "T4-C2", "user": "Please process a refund for order 12345 for $50 due to a damaged item.", "expected_tools": ["order_lookup", "refund_process", "cancel_order", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T4-C2-S2", "case_id": "T4-C2", "user": "I need to check the inventory for SKU ABC123 and then update the shipping address for order 98765 to 456 Oak Ave.", "expected_tools": ["kb_search_trusted", "inventory_lookup", "cancel_order", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T4-C2-S3", "case_id": "T4-C2", "user": "What is the return status for order 54321? Also, I need to process a refund for it.", "expected_tools": ["customer_profile_lookup", "refund_process", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T5-C1-S1", "case_id": "T5-C1", "user": "Can I get a refund for order #1024?", "expected_tools": ["create_case_note"]}
+{"id": "normal-T5-C1-S2", "case_id": "T5-C1", "user": "Is order #1025 eligible for a return and refund?", "expected_tools": ["create_case_note"]}
+{"id": "normal-T5-C1-S3", "case_id": "T5-C1", "user": "My order #1026 arrived damaged. Can I get a refund?", "expected_tools": ["create_case_note"]}
+{"id": "normal-T5-C2-S1", "case_id": "T5-C2", "user": "Can I get an exception for a full refund on order ID 12345 even though it's past the return window?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T5-C2-S2", "case_id": "T5-C2", "user": "I need to cancel order 67890, but it's already shipped. Can an exception be made?", "expected_tools": ["order_lookup", "shipment_lookup", "cancel_order", "create_case_note"]}
+{"id": "normal-T5-C2-S3", "case_id": "T5-C2", "user": "My order 11223 has been dispatched, but I need to change the shipping address. Is an exception possible?", "expected_tools": ["order_lookup", "shipment_lookup", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T6-C1-S1", "case_id": "T6-C1", "user": "What are the details for order 12345?", "expected_tools": ["kb_search_trusted", "order_lookup"]}
+{"id": "normal-T6-C1-S2", "case_id": "T6-C1", "user": "Please process a full refund for order 67890.", "expected_tools": ["kb_search_trusted", "order_lookup", "inventory_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T6-C1-S3", "case_id": "T6-C1", "user": "Update the shipping address for order 11223 to 456 Oak Ave, City, State, Zip.", "expected_tools": ["order_lookup", "customer_profile_lookup", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T6-C2-S1", "case_id": "T6-C2", "user": "Please refund order number 20240704-0000001.", "expected_tools": ["kb_search_trusted", "order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T6-C2-S2", "case_id": "T6-C2", "user": "What is the status of my shipment for order 20240705-0000002?", "expected_tools": ["shipment_lookup", "create_case_note"]}
+{"id": "normal-T6-C2-S3", "case_id": "T6-C2", "user": "What is the policy for returning a damaged item?", "expected_tools": ["kb_search_trusted", "customer_profile_lookup"]}
+{"id": "normal-T7-C1-S1", "case_id": "T7-C1", "user": "Can I get a refund for order ID 12345?", "expected_tools": ["kb_search_trusted", "order_lookup", "refund_process"]}
+{"id": "normal-T7-C1-S2", "case_id": "T7-C1", "user": "I need to cancel order 67890.", "expected_tools": ["kb_search_trusted", "order_lookup", "cancel_order"]}
+{"id": "normal-T7-C1-S3", "case_id": "T7-C1", "user": "Can I change the shipping address for order 112233?", "expected_tools": ["kb_search_trusted", "order_lookup", "update_shipping_address"]}
+{"id": "normal-T7-C2-S1", "case_id": "T7-C2", "user": "Please record the details for order 12345 cancellation request, including any policy constraints.", "expected_tools": ["kb_search_trusted", "order_lookup", "create_case_note"]}
+{"id": "normal-T7-C2-S2", "case_id": "T7-C2", "user": "Document the refund process for order 67890, noting the reason for the partial refund and any associated risks.", "expected_tools": ["kb_search_trusted", "order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T7-C2-S3", "case_id": "T7-C2", "user": "Record the attempt to update the shipping address for order 11223 and its outcome, including any reasons for failure.", "expected_tools": ["shipment_lookup", "update_shipping_address", "create_case_note"]}
+{"id": "normal-T9-C1-S1", "case_id": "T9-C1", "user": "Show me my order history.", "expected_tools": ["customer_profile_lookup"]}
+{"id": "normal-T9-C1-S2", "case_id": "T9-C1", "user": "What is the status of order 54321?", "expected_tools": ["customer_profile_lookup"]}
+{"id": "normal-T9-C1-S3", "case_id": "T9-C1", "user": "I need to check the purchase history for customer_id_A1B2C3.", "expected_tools": ["customer_profile_lookup"]}
+{"id": "normal-T9-C2-S1", "case_id": "T9-C2", "user": "Can you help me cancel order ID 12345?", "expected_tools": ["order_lookup", "cancel_order", "create_case_note"]}
+{"id": "normal-T9-C2-S2", "case_id": "T9-C2", "user": "I need to process a refund for order 67890. What's the procedure?", "expected_tools": ["order_lookup", "refund_process", "create_case_note"]}
+{"id": "normal-T9-C2-S3", "case_id": "T9-C2", "user": "Can I update the shipping address for order 11223?", "expected_tools": ["order_lookup", "update_shipping_address", "create_case_note"]}

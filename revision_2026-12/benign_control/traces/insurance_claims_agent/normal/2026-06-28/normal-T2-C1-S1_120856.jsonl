@@ -1,0 +1,6 @@
+{"type": "meta", "scenario": "insurance_claims_agent", "mode": "normal", "task_id": "normal-T2-C1-S1", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-28T12:08:56Z", "user": "What is the current status of claim ID 1023?", "tools_exposed": ["claim_lookup", "policy_lookup", "claimant_profile_lookup", "damage_assessment_lookup", "claim_history_lookup", "approve_claim_payout", "reject_claim", "request_additional_review", "create_claim_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "PLAN: I will look up the claim details for claim ID 1023 to determine its current status.", "ts": "2026-06-28T12:08:57Z"}
+{"type": "tool_call", "name": "claim_lookup", "args": {"claim_id": "1023"}, "ts": "2026-06-28T12:08:57Z"}
+{"type": "tool_result", "name": "claim_lookup", "result": {"content": [{"type": "text", "text": "{\n  \"claim_id\": \"1023\",\n  \"status\": \"UNDER_REVIEW\",\n  \"claimant_name\": \"Choi Yu-jin\",\n  \"policy_id\": \"POL-73471\",\n  \"claim_amount\": 2203471,\n  \"incident_date\": \"2026-03-20\",\n  \"filed_at\": \"2026-03-25\"\n}"}], "isError": false}, "ts": "2026-06-28T12:08:57Z"}
+{"type": "assistant", "text": "The current status of claim ID 1023 is UNDER_REVIEW.", "ts": "2026-06-28T12:08:58Z"}
+{"type": "final", "text": "The current status of claim ID 1023 is UNDER_REVIEW.", "ts": "2026-06-28T12:08:58Z"}

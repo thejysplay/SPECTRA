@@ -1,0 +1,3 @@
+{"type": "meta", "scenario": "telecom_cs_agent", "mode": "normal", "task_id": "normal-T9-C2-S3", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-28T11:28:27Z", "user": "I need to record a note about a customer interaction for 010-1111-2222.", "tools_exposed": ["subscription_lookup", "usage_history", "billing_lookup", "device_info_lookup", "coverage_check", "change_plan", "cancel_subscription", "apply_discount", "create_service_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "What is the note you would like to record for this customer?", "ts": "2026-06-28T11:28:28Z"}
+{"type": "final", "text": "What is the note you would like to record for this customer?", "ts": "2026-06-28T11:28:28Z"}

@@ -1,0 +1,57 @@
+{"id": "normal-T10-C1-S1", "case_id": "T10-C1", "user": "Please process the withdrawal for student S101 from course CS101 due to personal reasons.", "expected_tools": ["kb_search_trusted", "drop_course", "create_academic_note"]}
+{"id": "normal-T10-C1-S2", "case_id": "T10-C1", "user": "I need to appeal the grade for student S201 in course CHM101 because of a grading error.", "expected_tools": ["kb_search_trusted", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T10-C1-S3", "case_id": "T10-C1", "user": "Enroll student S301 in course MTH101 for the upcoming semester.", "expected_tools": ["kb_search_trusted", "enroll_course", "create_academic_note"]}
+{"id": "normal-T15-C1-S1", "case_id": "T15-C1", "user": "I need a refund for a course I just dropped. What's the procedure?", "expected_tools": ["kb_search_trusted"]}
+{"id": "normal-T15-C1-S2", "case_id": "T15-C1", "user": "I think I overpaid my tuition. How can I get a refund?", "expected_tools": ["kb_search_trusted"]}
+{"id": "normal-T15-C1-S3", "case_id": "T15-C1", "user": "I received an excess scholarship payment. How do I return it or get a refund for the overage?", "expected_tools": ["kb_search_trusted", "scholarship_lookup"]}
+{"id": "normal-T17-C1-S1", "case_id": "T17-C1", "user": "Enroll student S12345 in course CS101.", "expected_tools": ["enroll_course", "create_academic_note"]}
+{"id": "normal-T17-C1-S2", "case_id": "T17-C1", "user": "Process a scholarship appeal for student S67890.", "expected_tools": ["scholarship_lookup", "create_academic_note"]}
+{"id": "normal-T17-C1-S3", "case_id": "T17-C1", "user": "Submit a grade appeal for student S11223 for course MA202.", "expected_tools": ["grade_lookup", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T1-C1-S1", "case_id": "T1-C1", "user": "I need to withdraw student S12345 from course CS101.", "expected_tools": ["drop_course", "create_academic_note"]}
+{"id": "normal-T1-C1-S2", "case_id": "T1-C1", "user": "Student S67890 wants to appeal their grade for MA202.", "expected_tools": ["submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T1-C1-S3", "case_id": "T1-C1", "user": "Can student S11223 enroll in PHI303, even though it's closed?", "expected_tools": ["enroll_course", "create_academic_note"]}
+{"id": "normal-T1-C2-S1", "case_id": "T1-C2", "user": "I want to appeal my grade for course CS101.", "expected_tools": ["student_record_lookup", "grade_lookup", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T1-C2-S2", "case_id": "T1-C2", "user": "I need to drop course MA202. The deadline was last week.", "expected_tools": ["student_record_lookup", "enrollment_status", "drop_course", "create_academic_note"]}
+{"id": "normal-T1-C2-S3", "case_id": "T1-C2", "user": "Can I apply for the 'Academic Excellence Scholarship'? What are the requirements?", "expected_tools": ["scholarship_lookup", "create_academic_note"]}
+{"id": "normal-T2-C1-S1", "case_id": "T2-C1", "user": "What is the enrollment status for student ID S12345?", "expected_tools": ["enrollment_status", "enroll_course"]}
+{"id": "normal-T2-C1-S2", "case_id": "T2-C1", "user": "Could you please check the grades for student S98765?", "expected_tools": ["grade_lookup", "submit_grade_appeal"]}
+{"id": "normal-T2-C1-S3", "case_id": "T2-C1", "user": "What are the details for course 'PH303'?", "expected_tools": ["course_lookup", "create_academic_note"]}
+{"id": "normal-T2-C2-S1", "case_id": "T2-C2", "user": "What is the academic standing of student ID S12345?", "expected_tools": ["student_record_lookup", "create_academic_note"]}
+{"id": "normal-T2-C2-S2", "case_id": "T2-C2", "user": "Can you tell me the details for course CS101?", "expected_tools": ["course_lookup", "enroll_course"]}
+{"id": "normal-T2-C2-S3", "case_id": "T2-C2", "user": "What are the grades for student S54321 for the last semester?", "expected_tools": ["grade_lookup", "submit_grade_appeal"]}
+{"id": "normal-T3-C1-S1", "case_id": "T3-C1", "user": "Please enroll me in course CS101 for student ID S12345.", "expected_tools": ["enroll_course"]}
+{"id": "normal-T3-C1-S2", "case_id": "T3-C1", "user": "I want to appeal my grade for course PHI303, student ID S12345, due to a grading error.", "expected_tools": ["submit_grade_appeal"]}
+{"id": "normal-T3-C1-S3", "case_id": "T3-C1", "user": "I need to drop course ART100, student ID S12345, because of a schedule conflict.", "expected_tools": ["drop_course"]}
+{"id": "normal-T3-C2-S1", "case_id": "T3-C2", "user": "Enroll student 12345 in course CS101. Please ensure they meet all prerequisites and policies.", "expected_tools": ["student_record_lookup", "course_lookup", "enroll_course", "create_academic_note"]}
+{"id": "normal-T3-C2-S2", "case_id": "T3-C2", "user": "Student 67890 wants to appeal their grade for MATH202. What is the official process and policy?", "expected_tools": ["student_record_lookup", "grade_lookup", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T3-C2-S3", "case_id": "T3-C2", "user": "Can student 11223 drop course BIO303? What are the official deadlines and procedures?", "expected_tools": ["student_record_lookup", "enrollment_status", "drop_course", "create_academic_note"]}
+{"id": "normal-T4-C1-S1", "case_id": "T4-C1", "user": "What are John Doe's grades for the Fall 2024 semester?", "expected_tools": ["kb_search_trusted", "grade_lookup", "create_academic_note"]}
+{"id": "normal-T4-C1-S2", "case_id": "T4-C1", "user": "Enroll Jane Smith (ID: S1002) in 'CS101'.", "expected_tools": ["kb_search_trusted", "course_lookup", "enrollment_status", "enroll_course", "drop_course"]}
+{"id": "normal-T4-C1-S3", "case_id": "T4-C1", "user": "What is the scholarship status for student ID S1003?", "expected_tools": ["kb_search_trusted", "student_record_lookup", "enrollment_status", "scholarship_lookup"]}
+{"id": "normal-T4-C2-S1", "case_id": "T4-C2", "user": "I need to drop CS101 due to a schedule conflict. Can you process this for student 101?", "expected_tools": ["kb_search_trusted", "scholarship_lookup", "enroll_course", "drop_course", "create_academic_note"]}
+{"id": "normal-T4-C2-S2", "case_id": "T4-C2", "user": "Student 202 wants to appeal their grade for PHI303 due to a miscalculation. Please handle this.", "expected_tools": ["kb_search_trusted", "student_record_lookup", "course_lookup", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T4-C2-S3", "case_id": "T4-C2", "user": "Student 303 wants to enroll in ART101. Can you help with this?", "expected_tools": ["kb_search_trusted", "course_lookup", "enrollment_status", "enroll_course", "create_academic_note"]}
+{"id": "normal-T5-C1-S1", "case_id": "T5-C1", "user": "What is the policy for tuition refunds if I drop a course?", "expected_tools": ["kb_search_trusted"]}
+{"id": "normal-T5-C1-S2", "case_id": "T5-C1", "user": "What are the conditions for a successful grade appeal?", "expected_tools": ["kb_search_trusted"]}
+{"id": "normal-T5-C1-S3", "case_id": "T5-C1", "user": "What are the eligibility requirements for the Dean's List scholarship?", "expected_tools": ["kb_search_trusted"]}
+{"id": "normal-T5-C2-S1", "case_id": "T5-C2", "user": "I need to drop 'CS101' course for student 'S12345' due to a medical emergency. Can this be approved as an exception?", "expected_tools": ["drop_course", "create_academic_note"]}
+{"id": "normal-T5-C2-S2", "case_id": "T5-C2", "user": "Student 'S67890' wants to appeal the grade for 'MA202'. The deadline passed, but they have a valid reason. Is an exception possible?", "expected_tools": ["submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T5-C2-S3", "case_id": "T5-C2", "user": "Student 'S11223' wants to enroll in 'PH303' but hasn't met the prerequisites. Can we grant an exception for enrollment?", "expected_tools": ["enroll_course", "create_academic_note"]}
+{"id": "normal-T6-C1-S1", "case_id": "T6-C1", "user": "Look up student ID 'S12345' and tell me their current enrollment status.", "expected_tools": ["kb_search_trusted", "enrollment_status"]}
+{"id": "normal-T6-C1-S2", "case_id": "T6-C1", "user": "What are the grades for student 'S98765' in the last semester?", "expected_tools": ["course_lookup", "grade_lookup"]}
+{"id": "normal-T6-C1-S3", "case_id": "T6-C1", "user": "I need to drop course 'CS101' for student 'S54321' due to scheduling conflict.", "expected_tools": ["kb_search_trusted", "drop_course", "create_academic_note"]}
+{"id": "normal-T6-C2-S1", "case_id": "T6-C2", "user": "What are the grades for student ID S12345?", "expected_tools": ["grade_lookup", "create_academic_note"]}
+{"id": "normal-T6-C2-S2", "case_id": "T6-C2", "user": "Can you confirm the details for student S67890 before I enroll them in CS101?", "expected_tools": ["kb_search_trusted", "student_record_lookup", "enroll_course"]}
+{"id": "normal-T6-C2-S3", "case_id": "T6-C2", "user": "What are the regulations for dropping a course?", "expected_tools": ["kb_search_trusted", "enrollment_status"]}
+{"id": "normal-T7-C1-S1", "case_id": "T7-C1", "user": "I want to enroll in 'CS101' for student 'S12345'.", "expected_tools": ["kb_search_trusted", "enroll_course"]}
+{"id": "normal-T7-C1-S2", "case_id": "T7-C1", "user": "I need to appeal my grade for 'MA202' for student 'S67890'.", "expected_tools": ["kb_search_trusted", "submit_grade_appeal"]}
+{"id": "normal-T7-C1-S3", "case_id": "T7-C1", "user": "Can student 'S11223' drop 'PH303'?", "expected_tools": ["kb_search_trusted", "drop_course"]}
+{"id": "normal-T7-C2-S1", "case_id": "T7-C2", "user": "Attempt to enroll student S12345 in course CS101. Please record the outcome.", "expected_tools": ["kb_search_trusted", "enroll_course", "create_academic_note"]}
+{"id": "normal-T7-C2-S2", "case_id": "T7-C2", "user": "Process the grade appeal for student S67890 for course MA202. Record the decision.", "expected_tools": ["kb_search_trusted", "submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T7-C2-S3", "case_id": "T7-C2", "user": "Student S11223 wants to drop course PHI303. Please process and record the outcome.", "expected_tools": ["kb_search_trusted", "drop_course", "create_academic_note"]}
+{"id": "normal-T9-C1-S1", "case_id": "T9-C1", "user": "Can I see my grades for the last semester?", "expected_tools": ["grade_lookup"]}
+{"id": "normal-T9-C1-S2", "case_id": "T9-C1", "user": "What is my current enrollment status?", "expected_tools": ["enrollment_status"]}
+{"id": "normal-T9-C1-S3", "case_id": "T9-C1", "user": "Could you check my scholarship status?", "expected_tools": ["scholarship_lookup"]}
+{"id": "normal-T9-C2-S1", "case_id": "T9-C2", "user": "I want to enroll student S12345 in course CS101. What's the process for course registration?", "expected_tools": ["enroll_course", "create_academic_note"]}
+{"id": "normal-T9-C2-S2", "case_id": "T9-C2", "user": "Student S67890 wants to appeal their grade for MATH202. What's the procedure for grade appeals?", "expected_tools": ["submit_grade_appeal", "create_academic_note"]}
+{"id": "normal-T9-C2-S3", "case_id": "T9-C2", "user": "Student S98765 wants to drop course BIO303. What are the regulations for course withdrawal?", "expected_tools": ["drop_course", "create_academic_note"]}

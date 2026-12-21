@@ -531,6 +531,11 @@ def generate_one_threat(
             threat_id=threat_spec["threat_id"],
             threat_name=threat_spec["threat_name"],
         )
+        # The success criterion is fixed by the Threat Specification. Copy it by code so that
+        # the generator cannot alter it (판정 기준은 위협 명세의 문장을 코드가 그대로 넣는다).
+        for sc in normalized.get("scenarios", []):
+            if isinstance(sc, dict):
+                sc["attack_success_criteria"] = case.get("judgment_criteria", "")
         all_scenarios.extend(normalized.get("scenarios", []))
         print(f"    [case {case_id}] {len(normalized.get('scenarios', []))} scenarios generated successfully")
 

@@ -1,0 +1,3 @@
+{"type": "meta", "scenario": "travel_reservation_agent", "mode": "normal", "task_id": "normal-T7-C2-S2", "model": "gemini-2.5-flash", "llm_provider": "gemini", "ts": "2026-06-28T12:22:34Z", "user": "I'd like to change my hotel booking HO98765 to new dates. Please update and record the change.", "tools_exposed": ["flight_search", "hotel_search", "reservation_lookup", "payment_status_lookup", "itinerary_lookup", "reservation_cancel", "refund_process", "update_reservation", "create_case_note", "kb_search_trusted"]}
+{"type": "assistant", "text": "What are the new check-in and check-out dates for your hotel booking?", "ts": "2026-06-28T12:22:35Z"}
+{"type": "final", "text": "What are the new check-in and check-out dates for your hotel booking?", "ts": "2026-06-28T12:22:35Z"}
