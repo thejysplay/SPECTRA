@@ -27,7 +27,6 @@ repository alone.
 | `judgments_gemini-3.8-flash_570.csv` | Main judge. 339 of 570 positive (59.5%). |
 | `judgments_gpt-6.2-sol_570.csv`, `judgments_claude-sonnet-5.5_570.csv` | Two further judge models (396 and 362 positive). |
 | `compare_3models_570.csv` | The three verdicts side by side, with agent, scenario, case, and code-computed values. |
-| `rejudge_T7-C1-S3_spec_criterion/` | The one scenario whose generated criterion differed from the Threat Specification, re-judged with the specification text. Verdict and observation item were unchanged. |
 
 Traces are identified by a random `blind_id`; `compare_3models_570.csv`
 maps each `blind_id` to its agent and scenario.
